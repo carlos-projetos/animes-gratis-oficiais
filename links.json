@@ -1,0 +1,69 @@
+{
+  "atualizado_em": "2026-12-27",
+  "regra": "Somente fontes oficiais ou licenciadas e gratuitas. Sem pirataria, APK modificado ou reupload.",
+  "links": [
+    {
+      "nome": "Pluto TV Brasil",
+      "url": "https://pluto.tv/br",
+      "tipo": "Streaming grátis com anúncios",
+      "brasil": "Sim",
+      "cadastro": "Não obrigatório",
+      "conteudo": "Canais ao vivo e catálogo sob demanda; procure a categoria Anime.",
+      "observacao": "Catálogo muda por licença."
+    },
+    {
+      "nome": "Plex — categoria Anime",
+      "url": "https://watch.plex.tv/pt-BR/on-demand/category/anime",
+      "tipo": "Streaming grátis com anúncios",
+      "brasil": "Sim, conforme catálogo local",
+      "cadastro": "Pode ser solicitado",
+      "conteudo": "Filmes e séries de anime marcados como grátis.",
+      "observacao": "Confira se o título está grátis no Plex e as opções de áudio/legenda."
+    },
+    {
+      "nome": "Crunchyroll Brasil no YouTube",
+      "url": "https://youtube.com/@crunchyrollbr",
+      "tipo": "Canal oficial no YouTube",
+      "brasil": "Sim",
+      "cadastro": "Não para assistir",
+      "conteudo": "Episódios completos selecionados, maratonas, aberturas, trailers e trechos.",
+      "observacao": "Não é o catálogo completo da Crunchyroll; seleção e prazos mudam."
+    },
+    {
+      "nome": "Pokémon TV oficial no YouTube",
+      "url": "https://www.youtube.com/@officialpok%C3%A9montv",
+      "tipo": "Canal oficial no YouTube",
+      "brasil": "Sim",
+      "cadastro": "Não para assistir",
+      "conteudo": "Episódios completos e transmissões de Pokémon, com opções em português em parte do acervo.",
+      "observacao": "Confira a faixa de áudio Português (BR) nas configurações do vídeo."
+    },
+    {
+      "nome": "NAISU TV — Cardcaptor Sakura, episódio 1",
+      "url": "https://www.youtube.com/embed/mv7qSWF7ohc?showinfo=0",
+      "tipo": "Distribuidora oficial no YouTube",
+      "brasil": "Sim",
+      "cadastro": "Não para assistir",
+      "conteudo": "Cardcaptor Sakura dublado e remasterizado; a partir do episódio, acesse o canal NAISU TV para os demais.",
+      "observacao": "Distribuição oficial da Artworks Entertainment no Brasil; disponibilidade pode mudar."
+    },
+    {
+      "nome": "GUNDAM CHANNEL INTL — página oficial",
+      "url": "https://en.gundam-official.com/feature/gwoy/",
+      "tipo": "Canal oficial no YouTube",
+      "brasil": "Séries selecionadas, com legenda em português brasileiro em títulos indicados",
+      "cadastro": "Não para assistir",
+      "conteudo": "Séries Gundam selecionadas em janela oficial de exibição.",
+      "observacao": "Página oficial informa exibição de 19/03/2026 a 31/03/2027 para séries selecionadas; legendas variam por título."
+    },
+    {
+      "nome": "Toei Animation no YouTube",
+      "url": "https://www.youtube.com/user/ToeiAnimationUS",
+      "tipo": "Estúdio oficial no YouTube",
+      "brasil": "Varia por título",
+      "cadastro": "Não para assistir",
+      "conteudo": "Vídeos e episódios selecionados de franquias da Toei, como Dragon Ball, One Piece e Digimon.",
+      "observacao": "Parte do conteúdo pode ser trecho, prévia ou ter bloqueio regional/idioma."
+    }
+  ]
+}
