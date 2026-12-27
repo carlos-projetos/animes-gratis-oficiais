@@ -64,6 +64,48 @@
       "cadastro": "Não para assistir",
       "conteudo": "Vídeos e episódios selecionados de franquias da Toei, como Dragon Ball, One Piece e Digimon.",
       "observacao": "Parte do conteúdo pode ser trecho, prévia ou ter bloqueio regional/idioma."
+    },
+    {
+      "nome": "Mercado Play",
+      "url": "https://www.oficinadanet.com.br/aplicativos/45195-aplicativos-assistir-filmes-gratis-no-celular",
+      "tipo": "Streaming grátis com anúncios",
+      "brasil": "Sim",
+      "cadastro": "Conta Mercado Livre pode ser pedida",
+      "conteudo": "Anime sob demanda nos títulos marcados Assistir grátis.",
+      "observacao": "Confira título a título; nem toda capa é grátis.",
+      "fonte_citada": "Oficina da Net"
+    },
+    {
+      "nome": "Yu-Gi-Oh! Português Brasileiro Oficial",
+      "url": "https://www.zigg.com.br/materia/8-sites-para-assistir-animes-online-gratis-e-pagos/",
+      "tipo": "Canal oficial no YouTube",
+      "brasil": "Sim",
+      "cadastro": "Não para assistir",
+      "conteudo": "150+ vídeos, episódios de Yu-Gi-Oh! GX em português.",
+      "observacao": "Seleção muda.",
+      "fonte_citada": "Zigg"
+    },
+    {
+      "nome": "MANGA Plus by SHUEISHA",
+      "url": "https://apps.apple.com/br/app/manga-plus-by-shueisha/id1442476536",
+      "tipo": "Mangá oficial grátis",
+      "brasil": "Sim, títulos variam",
+      "cadastro": "Não necessariamente",
+      "conteudo": "3 primeiros + 3 capítulos mais recentes grátis; novos simultâneos ao Japão.",
+      "observacao": "MAX pago só em inglês.",
+      "fonte_citada": "App Store BR / Shueisha"
     }
-  ]
+  ],
+  "pesquisa_profunda": {
+    "data": "2026-12-27",
+    "github": [
+      "https://github.com/otakulogy/anime-streaming",
+      "https://github.com/domflamingo2/fontes-de-anime-e-mangas"
+    ],
+    "nao_confirmados_brasil": [
+      "Tubi",
+      "ViX",
+      "Crunchyroll Channel"
+    ]
+  }
 }
