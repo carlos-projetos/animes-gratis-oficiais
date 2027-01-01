@@ -1,5 +1,8 @@
 # Animes Grátis Oficiais
 
+> **Autor:** Carlos Eduardo Azevedo Rodrigues — Nova Andradina–MS. **O que é:** lista pública de lugares oficiais ou licenciados para assistir anime de graça, com foco no Brasil.
+
+
 Lista pública de lugares **oficiais ou licenciados** para assistir anime **de graça**, com foco no Brasil. Atualizada em **27/12/2026**.
 
 > Sem pirataria, sem APK modificado, sem reupload e sem promessa de catálogo completo. O grátis aqui é sustentado por anúncios, janela promocional ou canal oficial do detentor/distribuidor.
